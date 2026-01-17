@@ -1,16 +1,31 @@
-# Nano Banana
+# 2D Game Assets
 
-A Claude Code skill for generating and editing images using the Gemini CLI's nanobanana extension.
+A Claude Code skill for generating 2D game assets using the Gemini CLI's nanobanana extension.
 
 ## Features
 
-- **Text-to-image generation** - Create images from natural language prompts
-- **Image editing** - Modify existing images with instructions
-- **Photo restoration** - Repair damaged or old photos
-- **Icon generation** - Create app icons and favicons
-- **Diagram creation** - Generate flowcharts and architecture diagrams
-- **Pattern generation** - Create seamless textures and patterns
-- **Story/sequential images** - Generate narrative image sequences
+- **Pixel Art Generation** - Create 8-bit, 16-bit, 32-bit, and modern pixel art
+- **Character Sprites** - Generate sprite sheets with animations and multiple directions
+- **Tilesets** - Create seamless tiles for platformers, top-down RPGs, and more
+- **Game UI** - Design health bars, buttons, dialog boxes, and HUD elements
+- **Items & Objects** - Generate weapons, potions, collectibles, and powerups
+- **Effects & Particles** - Create explosions, magic effects, and hit animations
+- **Backgrounds** - Generate parallax layers and environment art
+
+## Supported Art Styles
+
+| Style | Description |
+|-------|-------------|
+| **8-bit Pixel** | Classic NES-era, limited palette |
+| **16-bit Pixel** | SNES/Genesis era, richer colors |
+| **32-bit Pixel** | Detailed sprites, larger palette |
+| **Modern Pixel** | HD pixel art, any palette |
+| **Isometric** | 2:1 ratio isometric view |
+| **Hand-drawn** | Sketchy, organic lines |
+| **Vector/Flat** | Clean shapes, solid colors |
+| **Anime/Manga** | Japanese animation style |
+| **Watercolor** | Soft edges, textured |
+| **Chibi** | Cute, super-deformed characters |
 
 ## Prerequisites
 
@@ -43,62 +58,50 @@ gemini extensions install https://github.com/gemini-cli-extensions/nanobanana
 Copy the `SKILL.md` file to your Claude Code skills directory:
 
 ```bash
-mkdir -p ~/.claude/skills/nano-banana
-cp SKILL.md ~/.claude/skills/nano-banana/
+mkdir -p ~/.claude/skills/2d-game-assets
+cp SKILL.md ~/.claude/skills/2d-game-assets/
 ```
 
 Or clone this repository directly:
 
 ```bash
-git clone https://github.com/kkoppenhaver/cc-nano-banana ~/.claude/skills/nano-banana
+git clone https://github.com/your-username/cc-2d-game-assets ~/.claude/skills/2d-game-assets
 ```
 
 ## Usage
 
-Once installed, Claude Code will automatically use this skill when you ask for image generation. Examples:
+Once installed, Claude Code will automatically use this skill when you ask for game asset generation. Examples:
 
-- "Generate a blog header image for a post about machine learning"
-- "Create a YouTube thumbnail for a coding tutorial"
-- "Make an app icon for a productivity tool"
-- "Draw a flowchart showing user authentication"
-- "Edit this image to remove the background"
+- "Create a 16-bit pixel art character sprite with walk animation"
+- "Generate a forest tileset for a top-down RPG"
+- "Make pixel art UI elements for my game"
+- "Design some 8-bit style weapon icons"
+- "Create an anime-style character portrait for a visual novel"
 
-## Available Commands
+## Asset Categories
 
-| Command | Description |
-|---------|-------------|
-| `/generate` | Text-to-image generation |
-| `/edit` | Modify existing images |
-| `/restore` | Repair damaged photos |
-| `/icon` | Generate app icons |
-| `/diagram` | Create flowcharts and diagrams |
-| `/pattern` | Generate seamless patterns |
-| `/story` | Create sequential/narrative images |
-| `/nanobanana` | Natural language interface |
+| Category | Examples |
+|----------|----------|
+| **Characters** | Sprite sheets, portraits, enemy sprites |
+| **Tilesets** | Terrain, platforms, walls, decorations |
+| **Items** | Weapons, armor, potions, keys, coins |
+| **UI Elements** | Health bars, buttons, frames, menus |
+| **Effects** | Explosions, magic, particles, impacts |
+| **Backgrounds** | Parallax layers, skyboxes, environments |
 
-## Common Options
+## Common Sizes
 
-| Option | Description |
-|--------|-------------|
-| `--yolo` | Auto-approve tool actions (no prompts) |
-| `--count=N` | Generate N variations (1-8) |
-| `--preview` | Auto-open generated images |
-| `--styles="style1,style2"` | Apply artistic styles |
-| `--format=grid\|separate` | Output arrangement |
+| Asset Type | Recommended Sizes |
+|------------|-------------------|
+| Character sprites | 16x16, 32x32, 64x64, 128x128 |
+| Tiles | 8x8, 16x16, 32x32, 64x64 |
+| Icons | 16x16, 24x24, 32x32, 48x48 |
+| Portraits | 96x96, 128x128, 256x256 |
+| Backgrounds | 320x180, 640x360, 1280x720, 1920x1080 |
 
 ## Output
 
-Generated images are saved to `./nanobanana-output/` in your current working directory.
-
-## Model Selection
-
-Default model: `gemini-2.5-flash-image` (~$0.04/image)
-
-For higher quality output:
-
-```bash
-export NANOBANANA_MODEL=gemini-3-pro-image-preview
-```
+Generated assets are saved to `./nanobanana-output/` in your current working directory.
 
 ## License
 
